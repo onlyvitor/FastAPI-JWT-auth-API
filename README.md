@@ -1,12 +1,12 @@
 # FastAPI Authentication API com JWT
 
-Uma API REST robusta de autenticação construída com **FastAPI** e **SQLAlchemy**, implementando boas práticas de segurança com hashing de senhas e autenticação baseada em JWT.
+API REST de autenticação com foco em boas práticas de segurança com **FastAPI** e **SQLAlchemy**, implementando boas práticas de segurança com hashing de senhas e autenticação baseada em JWT.
 
-## 🎯 O que é
+##  O que é
 
 Uma aplicação backend que fornece um sistema completo de autenticação e autorização. Permite que usuários criem contas, façam login e acessem recursos protegidos através de tokens JWT. Ideal para servir como base de segurança em aplicações modernas.
 
-## 🛠 Stack
+## Stack
 
 - **FastAPI** - Framework web assíncrono de alta performance
 - **SQLAlchemy** - ORM para manipulação de banco de dados
@@ -17,17 +17,17 @@ Uma aplicação backend que fornece um sistema completo de autenticação e auto
 - **Alembic** - Versionamento de schema do banco de dados
 - **Uvicorn** - Servidor ASGI
 
-## ✨ Features
+## Features
 
-- ✅ **Criação de Conta** - Registro de novos usuários com validação de email
-- ✅ **Autenticação JWT** - Geração de access tokens e refresh tokens
-- ✅ **Hashing Seguro** - SHA256 + Bcrypt para senhas maiores que 72 bytes
-- ✅ **Proteção de Rotas** - Middleware para validar tokens em endpoints protegidos
-- ✅ **Migrations** - Alembic para versionamento do schema
-- ✅ **Validação de Dados** - Schemas Pydantic com regras de negócio
-- ✅ **Refresh Token** - Renovação de tokens de acesso expirados
+- **Criação de Conta** - Registro de novos usuários com validação de email
+- **Autenticação JWT** - Geração de access tokens e refresh tokens
+- **Hashing Seguro** - SHA256 + Bcrypt para senhas maiores que 72 bytes
+- **Proteção de Rotas** - Middleware para validar tokens em endpoints protegidos
+- **Migrations** - Alembic para versionamento do schema
+- **Validação de Dados** - Schemas Pydantic com regras de negócio
+- **Refresh Token** - Renovação de tokens de acesso expirados
 
-## 🚀 Como Rodar
+## Como Rodar
 
 ### Pré-requisitos
 - Python 3.11+
@@ -154,4 +154,4 @@ authAPI/
 
 ---
 
-**Desenvolvido com ❤️ para portfolio**
+Projeto desenvolvido para fins de aprendizado e portfólio, com foco em arquitetura backend e segurança.
